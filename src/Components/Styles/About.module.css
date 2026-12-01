@@ -278,6 +278,9 @@
 
 .interesticon img {
     width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    object-fit: contain;
 }
 
 .interesticon i {
@@ -300,9 +303,7 @@
     width:100%;
 }
 
-.description{
-    text-align:center;
-}
+
 
 .ppimage{
     width:280px;

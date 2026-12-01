@@ -1,4 +1,6 @@
 import images from "./exports";
+import experiences from "./Experience";
+import { calculateExperience } from "../utils/experienceCalculator";
 
 export const Educations = [
   {
@@ -167,5 +169,8 @@ export const certifications = [
   },
 ];
 
-export const sumarry =
-  "Full Stack .NET Developer with 3+ years of experience developing and supporting enterprise web applications using C#, .NET Core, ASP.NET Core, Angular, and SQL Server. Experienced in backend development, REST API design, database optimization, application troubleshooting, and full-stack delivery across healthcare and EdTech domains. Strong understanding of OOP, SOLID principles, layered architecture, dependency injection, unit testing, and Agile/SAFe methodologies, with a focus on building scalable and maintainable applications.";
+const totalExperience = calculateExperience(experiences).formatted;
+
+// export const sumarry = `Full Stack .NET Developer with  of professional experience developing and supporting enterprise web applications using C#, .NET Core, ASP.NET Core, Angular, and SQL Server. Experienced in backend development, REST API design, database optimization, application troubleshooting, and full-stack delivery across healthcare and EdTech domains. Strong understanding of OOP, SOLID principles, layered architecture, dependency injection, unit testing, and Agile/SAFe methodologies, with a focus on building scalable and maintainable applications.`;
+
+export const sumarry = `Full Stack .NET Developer with ${totalExperience} of professional experience in developing, maintaining, and supporting enterprise web applications across the Healthcare and EdTech domains. Hands-on experience with C#, ASP.NET, ASP.NET Core, Angular, TypeScript, SQL Server, and RESTful APIs. Strong understanding of SOLID principles, Dependency Injection, and Design Patterns, with practical experience in unit testing, SQL performance tuning, code reviews, application support, and production troubleshooting. Experienced in working with SAFe Agile teams and leveraging GitHub Copilot for AI-assisted development, debugging, and productivity enhancement.`;

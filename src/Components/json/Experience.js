@@ -10,6 +10,7 @@ const experiences = [
       "Completed full Agile sprint cycles — planning, development, and retrospectives — resolving bugs that reduced recurring incidents in the module, improving system performance.",
     ],
     current: false,
+    isInternshipt: 1,
   },
   {
     id: 2,
@@ -25,6 +26,7 @@ const experiences = [
       "Integrated APIs with Angular (V16) and performed integration testing with comprehensive test cases.",
     ],
     current: false,
+    isInternshipt: 0,
   },
   {
     id: 3,
@@ -45,6 +47,7 @@ const experiences = [
       "Participated in Scaled Agile sprint planning and estimations.",
     ],
     current: true,
+    isInternshipt: 0,
   },
 ];
 

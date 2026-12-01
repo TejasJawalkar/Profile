@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Container } from "reactstrap";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadFull } from "tsparticles";
@@ -11,6 +11,8 @@ import images from "./json/exports";
 import linksConstants from "./constants/links_constants";
 import particleOptions from "./constants/particle_constants";
 import { useNavigate } from "react-router-dom";
+import { ExperiencCal } from "./common/ExperiencCal";
+
 export const Home = () => {
   const [init, setInit] = useState(false);
   const navigate = useNavigate();
@@ -21,6 +23,7 @@ export const Home = () => {
       setInit(true);
     });
   }, []);
+
   const particlesLoaded = (container) => {};
   return (
     <>
@@ -71,13 +74,16 @@ export const Home = () => {
                 styles.ch3,
               )}
             >
-              With over <b>3+</b> years of experience building scalable
-              enterprise applications using
+              With over{" "}
+              <b>
+                <ExperiencCal />
+              </b>{" "}
+              of professional experience building scalable enterprise
+              applications using
               <span style={{ fontWeight: "bold" }}>
                 {" "}
                 C#, ASP.NET Core, Angular, SQL Server, Oracle SQL, REST APIs,
-                GitHub Copilot, Design Pattern, and Layered
-                Architecture.
+                GitHub Copilot, Design Pattern, and Layered Architecture.
               </span>
             </p>
             <div
