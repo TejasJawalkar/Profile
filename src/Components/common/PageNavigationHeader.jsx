@@ -9,10 +9,10 @@ export const PageNavigationHeader = () => {
   let pageName = "";
 
   if (pathname === "/") pageName = "";
-  else if (pathname === "/About") pageName = "Know More About Me";
-  else if (pathname === "/Services") pageName = "My Expertise & Services";
-  else if (pathname === "/Contact") pageName = "Get in Touch";
-  else if (pathname === "/Experience") pageName = "My Professional Experience";
+  else if (pathname === "/About") pageName = "Beyond the Code";
+  else if (pathname === "/Services") pageName = "Areas of Focus";
+  else if (pathname === "/Contact") pageName = "Reach Out";
+  else if (pathname === "/Experience") pageName = "Employment Details";
 
   return (
     <>

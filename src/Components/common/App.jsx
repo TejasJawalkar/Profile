@@ -22,7 +22,10 @@ function App() {
           <div className="mt-3 fixed-bottom"></div>
         </Router>
         <footer className="portfolio-footer">
-          <p>&copy; {new Date().getFullYear()} Tejas Jawalkar.</p>
+          <p>
+            &copy; {new Date().getFullYear()} - Tejas Jawalkar. Crafted with
+            passion and code.
+          </p>
         </footer>
       </Container>
     </>

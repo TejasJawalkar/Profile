@@ -135,7 +135,7 @@ export const Home = () => {
                 className={classNames(styles.contactbtn, "btn btn-primary")}
                 onClick={() => navigate("/Contact")}
               >
-                Hire Me!
+                Work With Me
               </button>
             </div>
           </div>
